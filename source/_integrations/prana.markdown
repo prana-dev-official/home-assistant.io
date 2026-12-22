@@ -75,6 +75,21 @@ The integration provides number entities to configure device settings.
 - **Display brightness**
   - **Description**: Adjusts the brightness of the device's display panel. The value can be set on a scale from 0 to 6, where 0 turns the display off and 6 is the maximum brightness.
 
+#### Selects
+
+The following select entities are only available on Prana Neo, if the device firmware supports these modes.
+
+- **Fresh air**
+  - **Description**: Runs only the supply fan to bring in fresh air.
+  - **Options**: Off, Position 1, Position 2, Position 3
+- **Extract mode**
+  - **Description**: Runs only the extract fan to remove air from the room.
+  - **Options**: Off, Position 1, Position 2, Position 3
+
+{% note %}
+Only one of these modes can be active at a time. Turning on Night, Auto turbo, Auto comfort, or Bound, or controlling a fan manually, turns them off.
+{% endnote %}
+
 #### Sensors
 
 The integration provides sensors to monitor air quality and environmental conditions.
